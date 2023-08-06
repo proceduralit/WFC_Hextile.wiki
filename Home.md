@@ -1,14 +1,12 @@
-### Welcome to the WFC_Hextile wiki!
+# WIP
+# Wave Function Collapse - Hextile Solver - Houdini HDA
+Wave function collapse solver for hexagon tiles - Houdini HDA
 
-* [Parameters](./Parameters)
-* * [init_image](./Parameters:-init_image)
-* * [Stable Diffusion](./Parameters:-Stable-Diffusion)
-* * [Output Details](./Parameters:-Output-Details)
-
-* [Setup DreamStudio Server](./Setup-DreamStudio-Server)
-* [Setup AUTOMATIC1111 Server](./Setup-AUTOMATIC1111-Server)
-
-![](https://github.com/proceduralit/StableDiffusion_Houdini_WIP/blob/main/doc_files/DS_cityA.jpg)
-![](https://github.com/proceduralit/StableDiffusion_Houdini_WIP/blob/main/doc_files/DS_cityB.jpg)
-
-This is a Houdini tool that submits the render output as the init_image and with getting help from PDG, enables artists to easily define variations on the Stable Diffusion parameters like Sampling Method, Steps, Prompt Strength, and Noise Strength. 
+## Main Tiles
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/main_tiles.jpg)
+## Solver
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/maintiles_solver.gif)
+## Variations
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/scatter_tiles.jpg)
+## Scatter
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/WFC_Hextile_mainPage.jpg)
