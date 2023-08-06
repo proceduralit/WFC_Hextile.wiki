@@ -12,4 +12,9 @@ https://kenney.nl/assets/hexagon-kit
 The first section just assigns some colors for having a better visualization.
 
 #### Twist Range
-The others are the general rendering parameters and you can read the Mantra documentation if you need to know more.
+The Solver needs this for calculating the tile's rotation. It's 1 for the tiles like the grass or the River-Crossing that their orientations don't affect their neighbors and it's 6 for the others.
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/twistRange.jpg)
+
+#### Weight
+Increasing the weight value will increase the chance of being selected by the Solver.
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/twistRange.jpg)
