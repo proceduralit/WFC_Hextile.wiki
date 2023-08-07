@@ -4,6 +4,7 @@ https://kenney.nl/assets/hexagon-kit
 
 [![IMAGE ALT TEXT HERE](https://github.com/proceduralit/WFC_Hextile/blob/main/doc_files/kenney.jpg)](https://kenney.nl/assets/hexagon-kit)
 
+### Network
 ![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/setupTiles_network.jpg)
 
 ### HDA - WFC Hextile Setup Tile
