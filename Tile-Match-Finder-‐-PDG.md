@@ -11,4 +11,5 @@ Each main tile needs to be checked with itself and all the other tiles. So the n
 
 ### matchFinder - HDA Processor
 ![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/TileMatchFinder_hdaProcessor.jpg)
-WFC_Hextile_Sides HDA will generate one JSON file for each combination. The files will be saved in the 
+WFC_Hextile_Sides HDA will generate one JSON file for each combination. The files will be saved in the \Models\BGEO\JSON_ALL directory but you can change it with the gen_JSON python node inside the HDA.
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/TileMatchFinder_genJSON.jpg)
