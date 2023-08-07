@@ -9,7 +9,7 @@ https://kenney.nl/assets/hexagon-kit
 ### HDA - WFC Hextile Setup Tile
 ![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/HDA_WFCHextileSetupTile.jpg)
 
-The first section just assigns some colors for having a better visualization.
+The first section assigns some colors for better visualization.
 
 #### Twist Range
 The Solver needs this for calculating the tile's rotation. It's 1 for the tiles like the grass or the River-Crossing that their orientations don't affect their neighbors and it's 6 for the others.
@@ -17,4 +17,24 @@ The Solver needs this for calculating the tile's rotation. It's 1 for the tiles 
 
 #### Weight
 Increasing the weight value will increase the chance of being selected by the Solver.
-![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/twistRange.jpg)
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/weight.jpg)
+
+### Weak
+Weak tiles are the ones that the solver will choose if there is no other option available
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/weak.jpg)
+
+### Foremost
+Opposite of the weak property. The solver will choose this and ignore the others.
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/foremost.jpg)
+
+### Priority
+You can define which sides have priority over the other sides, then ask the solver to solve those sides first.
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/Priority.jpg)
+
+### UE Asset
+The location of the tile in your UE project if you want to import it in Unreal Engine. The exporter will only export the transformation, so you need to have the tiles Static Meshes in your project before importing the data.
+
+### Save To Disk
+Save the tile in BGEO format. By default, it will be saved in the "..\Models\BGEO" directory but you can change it in the python node inside the HDA.
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/SaveToDisk_Path.jpg)
+
