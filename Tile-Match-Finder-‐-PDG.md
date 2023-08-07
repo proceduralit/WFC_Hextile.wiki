@@ -7,6 +7,8 @@ Make sure this node is pointing to the location where the tile BGEO files are sa
 
 ### tileSide - File Pattern
 Each main tile needs to be checked with itself and all the other tiles. So the number of tile combinations would be the power 2 of the number of the main tiles.
-![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/TileMatchFinder_mainTilePattern.jpg)
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/TileMatchFinder_sideTilePattern.jpg)
 
 ### matchFinder - HDA Processor
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/TileMatchFinder_hdaProcessor.jpg)
+WFC_Hextile_Sides HDA will generate one JSON file for each combination. The files will be saved in the 
