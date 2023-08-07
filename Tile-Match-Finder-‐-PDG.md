@@ -1,1 +1,12 @@
-Tile Match Finder - PDG
+After saving all the tiles in the BGEO format, we need to calculate all the valid combinations for the tiles.
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/TileMatchFinder_Network.jpg)
+
+### tileMain - File Pattern
+Make sure this node is pointing to the location where the tile BGEO files are saved. So after cooking the node, you should have as many work items as the BGEO files.
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/TileMatchFinder_mainTilePattern.jpg)
+
+### tileSide - File Pattern
+Each main tile needs to be checked with itself and all the other tiles. So the number of tile combinations would be the power 2 of the number of the main tiles.
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/TileMatchFinder_mainTilePattern.jpg)
+
+### matchFinder - HDA Processor
