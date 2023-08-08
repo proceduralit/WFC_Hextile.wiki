@@ -1,4 +1,4 @@
-### Welcome to the Wave Function Collapse Hextile Solver wiki!
+### Welcome to the Wave Function Collapse - Hextile Solver wiki!
 
 * [Setup Tiles](./Setup-Tiles)
 * [Tile Match Finder - PDG](./Tile-Match-Finder-‐-PDG)
