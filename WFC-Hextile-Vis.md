@@ -6,4 +6,4 @@ Just select the JSON file and then Visualize Tiles. The Main Tile is in the cent
 ![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileVIS_tiles.jpg)
 
 You can change the main tile from the Tile drop-down menu.
-![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileVIS_tiles.jpg)
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileVIS_tileMenu.jpg)
