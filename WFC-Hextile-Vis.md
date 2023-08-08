@@ -1,6 +1,9 @@
-WFC_Hextile_Vis HDA helps you to visualize the result of the match finder process.
+WFC_Hextile_Vis HDA helps you to visualize the result of the Tile Match Finder PDG.
 
-![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/TileMatchFinder_Network.jpg)
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileVIS_HDA.jpg)
 
-### tileMain - File Pattern
-Make sure this node is pointing to the location where the tile BGEO files are saved. So after cooking the node, you should have as many work items as the BGEO files.
+Just select the JSON file and then Visualize Tiles. The Main Tile is in the center and all the valid combinations would be shown for each side.
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileVIS_tiles.jpg)
+
+You can change the main tile from the Tile drop-down menu.
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileVIS_tiles.jpg)
