@@ -1,9 +1,8 @@
 ### Welcome to the Wave Function Collapse Hextile Solver wiki!
 
 * [Setup Tiles](./Setup-Tiles)
-* * [init_image](./Parameters:-init_image)
-* * [Stable Diffusion](./Parameters:-Stable-Diffusion)
-* * [Output Details](./Parameters:-Output-Details)
+* [Tile Match Finder - PDG](./Tile-Match-Finder-‐-PDG)
+* [WFC Hextile Vis](./WFC-Hextile-Vis)
 
 ![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/maintiles_solver.gif)
 
