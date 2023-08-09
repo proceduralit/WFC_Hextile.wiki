@@ -14,11 +14,19 @@ The first section assigns the colors. These colors are saved as a primitive attr
 
 #### Twist Range
 The Solver needs this for calculating the tile's rotation. It's 1 for the tiles like the grass or the River-Crossing that their orientations don't affect their neighbors and it's 6 for the others.
+
 ![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/twistRange.jpg)
 
 #### Weight
 Increasing the weight value will increase the chance of being selected by the Solver.
-![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/weight.jpg)
+
+river_straight - Weight 1.0
+
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/setupTiles_weight1.gif)
+
+river_straight - Weight 10.0
+
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/setupTiles_weight10.gif)
 
 ### Weak
 Weak tiles are the ones that the solver will choose if there is no other option available
