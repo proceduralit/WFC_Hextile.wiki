@@ -17,17 +17,6 @@ Solve priority side first - Disabled.
 
 ![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/setupTiles_priorityDisabled.gif)
 
-
-The first option is adding an init cell and setting the values manually.
-
-![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileInit_setValues.gif)
-
-The other option is enabling the viewerState and defining it interactively.
-
-Click on a cell to add it to the list.
-
-Scroll to iterate over the tiles.
-
-Ctrl+Scroll for twisting the tile.
-
-![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileInit_interactive.gif)
+### Step By Step
+You don't need to solve the map when this parameter is enabled. Just Play the scene and let the Solver generate each tile in each frame.
+Or, disable this parameter and click the Solve button. Solver will generate all the tiles and show you the result.  
