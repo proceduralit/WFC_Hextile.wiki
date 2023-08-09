@@ -19,4 +19,7 @@ Solve priority side first - Disabled.
 
 ### Step By Step
 You don't need to solve the map when this parameter is enabled. Just Play the scene and let the Solver generate each tile in each frame.
-Or, disable this parameter and click the Solve button. Solver will generate all the tiles and show you the result.  
+Or, disable this parameter and click the Solve button. Solver will generate all the tiles and show you the result.
+
+### Export Map
+Exports the solved map as a JSON file. I already made a simple importer for Unreal Engine. 
