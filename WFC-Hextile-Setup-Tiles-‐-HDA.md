@@ -30,7 +30,14 @@ river_straight - Weight 10.0
 
 ### Weak
 Weak tiles are the ones that the solver will choose if there is no other option available
-![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/weak.jpg)
+
+No weak tile
+
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/setupTiles_weakDisabled.gif)
+
+Weak enabled for all the intersection tiles
+
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/setupTiles_weakForemostEnabled.gif)
 
 ### Foremost
 Opposite of the weak property. The solver will choose this and ignore the others.
