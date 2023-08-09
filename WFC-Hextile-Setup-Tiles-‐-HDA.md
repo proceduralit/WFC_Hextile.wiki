@@ -52,7 +52,15 @@ Foremost enabled on the grass tile.
 
 ### Priority
 You can define which sides have priority over the other sides, then ask the solver to solve those sides first.
-![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/Priority.jpg)
+
+The priority has been set on the sides with the river.
+Solve priority side first - Enabled. 
+
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/setupTiles_priorityEnabled.gif)
+
+Solve priority side first - Disabled. 
+
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/setupTiles_priorityDisabled.gif)
 
 ### UE Asset
 The location of the tile in your UE project if you want to import it in Unreal Engine. The exporter will only export the transformation, so you need to have the tiles Static Meshes in your project before importing the data.
