@@ -10,7 +10,7 @@ https://kenney.nl/assets/hexagon-kit
 ### HDA - WFC Hextile Setup Tile
 ![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/HDA_WFCHextileSetupTile.jpg)
 
-The first section assigns some colors for better visualization.
+The first section assigns the colors. These colors are saved as a primitive attribute and besides giving a better visualization, help the match finder to find the valid combinations on each side of the tile.
 
 #### Twist Range
 The Solver needs this for calculating the tile's rotation. It's 1 for the tiles like the grass or the River-Crossing that their orientations don't affect their neighbors and it's 6 for the others.
