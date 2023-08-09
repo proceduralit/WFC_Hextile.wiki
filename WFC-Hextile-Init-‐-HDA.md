@@ -1,9 +1,7 @@
-WFC_Hextile_Loader HDA, load the BGEO tiles based on the data in the JSON file. Just select the JSON file and Generate Tiles.
+WFC_Hextile_Init HDA defines the constraint tiles. These tiles won't be changed during the solving process and the solver will use them to generate the neighbor tiles. So we need to have one constraint tile at least in the map before starting the solving process.
 
-![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileLoader_hda.jpg)
+The first input of the HDA node is the map points and the second input is the WFC_Hextile_Loader.
 
-All the tiles should be loaded in the Tiles Parameter section. You also have access to the tile properties that were set in the init step(Weight, Weak, Foremost, and Twist Range).
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileInit_HDA.jpg)
 
-* [WFC Hextile Setup Tiles - HDA](./WFC-Hextile-Setup-Tiles-‐-HDA)
 
-![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileLoader_tileParameters.jpg)
