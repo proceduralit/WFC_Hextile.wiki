@@ -1,10 +1,22 @@
-WFC_Hextile_Init HDA defines the constraint tiles. These tiles won't be changed during the solving process and the solver will use them to generate the neighbor tiles. So we need to have one constraint tile at least in the map before starting the solving process.
+Connect the WFC_Hextile_Init to the first input and the WFC_Hextile_Loader to the second input and then solve the map.
 
-The first input of the HDA node is the map points and the second input is the WFC_Hextile_Loader.
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileSolver_hda.jpg)
 
-![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileInit_HDA.jpg)
+### Grid Seed
+Different seed values will generate different results.
 
-There are two options for defining the constraint tiles. 
+### Solve priority Side First
+You can define which sides have priority in the Setup_Tile stage, then ask the solver to solve those sides first.
+
+The priority has been set on the sides with the river.
+Solve priority side first - Enabled. 
+
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/setupTiles_priorityEnabled.gif)
+
+Solve priority side first - Disabled. 
+
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/setupTiles_priorityDisabled.gif)
+
 
 The first option is adding an init cell and setting the values manually.
 
