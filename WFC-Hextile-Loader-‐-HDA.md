@@ -1,13 +1,9 @@
-WFC_Hextile_Vis HDA helps you to visualize the result of the Tile Match Finder PDG.
+WFC_Hextile_Loader HDA, load the BGEO tiles based on the data in the JSON file. Just select the JSON file and Generate Tiles.
 
-![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileVIS_HDA.jpg)
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileLoader_hda.jpg)
 
-Just select the JSON file and then Visualize Tiles. The Main Tile is in the center and all the valid combinations would be shown for each side.
+All the tiles should be loaded in the Tiles Parameter section. You also have access to the tile properties that were set in the init step(Weight, Weak, Foremost, and Twist Range).
 
-![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileVIS_tiles.jpg)
+* [WFC Hextile Setup Tiles - HDA](./WFC-Hextile-Setup-Tiles-‐-HDA)
 
-
-You can change the main tile from the Tile drop-down menu.
-
-
-![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileVIS_tileMenu.jpg)
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileLoader_tileParameters.jpg)
