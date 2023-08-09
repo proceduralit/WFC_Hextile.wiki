@@ -41,7 +41,14 @@ Weak enabled for all the intersection tiles
 
 ### Foremost
 Opposite of the weak property. The solver will choose this and ignore the others.
-![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/foremost.jpg)
+
+No tile with foremost enabled.
+
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/setupTiles_foremostDisabled.gif)
+
+Foremost enabled on the grass tile.
+
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/setupTiles_weakForemostEnabled.gif)
 
 ### Priority
 You can define which sides have priority over the other sides, then ask the solver to solve those sides first.
