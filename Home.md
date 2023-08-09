@@ -1,7 +1,8 @@
 ### Welcome to the Wave Function Collapse - Hextile Solver wiki!
 
-* [Setup Tiles](./Setup-Tiles)
+* [WFC Hextile Setup Tiles - HDA](./WFC-Hextile-Setup-Tiles-‐-HDA)
 * [Tile Match Finder - PDG](./Tile-Match-Finder-‐-PDG)
-* [WFC Hextile Vis](./WFC-Hextile-Vis)
+* [WFC Hextile Vis - HDA](./WFC-Hextile-Vis-‐-HDA)
+* [WFC Hextile Loader - HDA](./WFC-Hextile-Loader-‐-HDA)
 
 ![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/maintiles_solver.gif)
