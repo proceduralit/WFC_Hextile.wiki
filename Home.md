@@ -5,5 +5,6 @@
 * [WFC Hextile Vis - HDA](./WFC-Hextile-Vis-‐-HDA)
 * [WFC Hextile Loader - HDA](./WFC-Hextile-Loader-‐-HDA)
 * [WFC Hextile Init - HDA](./WFC-Hextile-Init-‐-HDA)
+* [WFC Hextile Solver - HDA](./WFC-Hextile-Solver-‐-HDA)
 
 ![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/maintiles_solver.gif)
