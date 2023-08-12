@@ -25,3 +25,6 @@ Seed affects the random picker for all the option tiles and Tile Seed for each t
 Defines the chance of picking the option tile.
 
 ![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileScatter_parameters.gif)
+
+### Export Map
+Like Hextile_Solver HDA, you can export the map as a JSON file. I already made a simple importer for Unreal Engine. 
