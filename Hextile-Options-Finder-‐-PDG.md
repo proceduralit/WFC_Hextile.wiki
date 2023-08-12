@@ -1,6 +1,10 @@
-After solving the tile map you can replace the raw tiles with detailed tiles, each raw tile can have multiple options tiles with different styles.
+After solving the tile map you can replace the raw tiles with option tiles, each raw tile can have multiple options tiles with different styles.
 
 ![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/scatter_tiles.jpg)
+
+Like the Tile Match Finder, I made another PDG network to find the correct options for each raw tile. You can find it in Obj/HextileOptionsFinder
+
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileOptionsFinder_network.jpg)
 
 ### Grid Seed
 Different seed values will generate different results.
