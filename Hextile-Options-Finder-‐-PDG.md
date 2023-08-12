@@ -1,6 +1,6 @@
-Connect the WFC_Hextile_Init to the first input and the WFC_Hextile_Loader to the second input and then solve the map.
+After solving the tile map you can replace the raw tiles with detailed tiles, each raw tile can have multiple options tiles with different styles.
 
-![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileSolver_hda.jpg)
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/scatter_tiles.jpg)
 
 ### Grid Seed
 Different seed values will generate different results.
