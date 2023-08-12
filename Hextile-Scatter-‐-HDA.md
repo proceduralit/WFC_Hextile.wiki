@@ -14,5 +14,7 @@ Scatter with the default values.
 
 ![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileScatter_default.jpg)
 
-### Grid Seed
-Different seed values will generate different results.
+### Twist
+#### Base Tile - Set the option tile twist value based on the raw tile twist value
+#### Random - Generate a random value for the twist value.
+
