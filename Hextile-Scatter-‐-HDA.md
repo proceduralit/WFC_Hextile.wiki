@@ -12,7 +12,7 @@ For each raw tile with options, the HDA will generate a new tab with parameters 
 
 Scatter with the default values.
 
-![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/WFC_Hextile_mainPage.jpg)
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/hextileScatter_default.jpg)
 
 ### Seed & Tile Seed
 Seed affects the random picker for all the option tiles and Tile Seed for each tile will change only the options in each tile category.
