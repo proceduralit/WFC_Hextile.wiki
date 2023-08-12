@@ -7,6 +7,6 @@
 * [WFC Hextile Init - HDA](./WFC-Hextile-Init-‐-HDA)
 * [WFC Hextile Solver - HDA](./WFC-Hextile-Solver-‐-HDA)
 * [Hextile Options Finder ‐ PDG](./Hextile-Options-Finder-‐-PDG)
-
+* [Hextile Scatter ‐ HDA](./Hextile-Scatter-‐-HDA)
 
 ![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/maintiles_solver.gif)
