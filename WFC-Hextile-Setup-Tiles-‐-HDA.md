@@ -66,7 +66,5 @@ Solve priority side first - Disabled.
 The location of the tile in your UE project if you want to import it in Unreal Engine. The exporter will only export the transformation, so you need to have the tiles Static Meshes in your project before importing the data.
 
 ### Save To Disk
-Save the tile in BGEO format. By default, it will be saved in the \Models\BGEO directory but you can change it with the python node inside the HDA.
-
-![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/SaveToDisk_Path.jpg)
+Save the tile in BGEO format. In the next step 
 
