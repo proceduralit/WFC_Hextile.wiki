@@ -1,5 +1,7 @@
 After saving all the tiles in the BGEO format, we need to calculate all the valid combinations for the tiles.
 
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/main_tiles.jpg)
+
 ![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/TileMatchFinder_Network.jpg)
 
 ### tileMain - File Pattern
