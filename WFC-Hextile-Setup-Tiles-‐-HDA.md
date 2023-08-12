@@ -66,5 +66,5 @@ Solve priority side first - Disabled.
 The location of the tile in your UE project if you want to import it in Unreal Engine. The exporter will only export the transformation, so you need to have the tiles Static Meshes in your project before importing the data.
 
 ### Save To Disk
-Save the tile in BGEO format. In the next step 
+Save the tile in BGEO format. Tile Match Finder will iterate over all the tiles in the Save Folder to find the valid tile combinations in the next step.
 
