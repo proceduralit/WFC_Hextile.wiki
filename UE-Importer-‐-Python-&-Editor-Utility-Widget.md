@@ -12,7 +12,6 @@ Enter the path to the JSON file and a name for the UE Actor.
 
 ![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/UEImport_map.jpg)
 
+It makes a new UE Actor and then adds a new InstancedStaticMesh component for each type of tile.
 
-
-### Seed & Tile Seed
-Seed affects the random picker for all the option tiles and Tile Seed for each tile will change only the options in each tile category.
+![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/UEImport_actor.jpg)
