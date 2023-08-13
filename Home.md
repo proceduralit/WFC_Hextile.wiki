@@ -8,5 +8,6 @@
 * [WFC Hextile Solver - HDA](./WFC-Hextile-Solver-‐-HDA)
 * [Hextile Options Finder ‐ PDG](./Hextile-Options-Finder-‐-PDG)
 * [Hextile Scatter ‐ HDA](./Hextile-Scatter-‐-HDA)
+* [UE Importer ‐ Editor Utility Widget](./UE-Importer-‐-Editor-Utility-Widget)
 
 ![](https://raw.githubusercontent.com/proceduralit/WFC_Hextile/main/doc_files/maintiles_solver.gif)
